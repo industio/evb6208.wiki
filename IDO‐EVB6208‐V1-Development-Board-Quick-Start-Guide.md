@@ -5,7 +5,7 @@ IDO-EVB6208-V1A is an evaluation board designed with Rockchip's new-generation 6
 
 The front interface diagram of IDO-EVB6208-V1A is shown below:
 
-<img src="https://cdn.nlark.com/yuque/0/2026/png/46996995/1791529337552-91f667dd-3076-4754-99a8-94435438251d.png" width="965" title="" crop="0,0,1,1" id="ub55d9fdc" class="ne-image">
+<img src="https://github.com/industio/evb6208/blob/main/img/document_image_rId6.png" width="965" title="" crop="0,0,1,1" id="ub55d9fdc" class="ne-image">
 
 The rear interface diagram of IDO-EVB6208-V1A is shown below:
 
