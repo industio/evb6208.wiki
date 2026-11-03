@@ -16,7 +16,7 @@ IDO-EVB3562-V2A Back
 
 ## 2.1. Get SDK from Dropbox
 
-Download path: Baidu Netdisk/Linux/Software Materials/SDK/
+Download path: Dropbox/EVB6208/Software information/SDK/
 
 ### 2.1.2. Verify MD5 Checksum
 
