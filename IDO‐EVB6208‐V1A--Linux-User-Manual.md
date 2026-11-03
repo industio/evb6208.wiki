@@ -10,7 +10,7 @@ The mainboard debug serial port is located at J10. It is recommended to use the 
 
 1. Open MobaXterm. The download link is as follows:
 
-Link: https://www.dropbox.com/home/Tools
+Dropbox:EVB6208/4.Software information/Tools/Serial Debug Tool
 
 <img src="https://github.com/industio/evb6208/blob/main/img/IDO-EVB6208-V1A%20%20Linux%20User%20Manual/document_image_rId8.png" width="500" title="" crop="0,0,1,1" id="jAOW6" class="ne-image">
 
@@ -481,7 +481,7 @@ The mainboard debug serial port is located at J10. It is recommended to use the 
 
 1. Open MobaXterm. The download link is as follows:
 
-Link: https://www.dropbox.com/home/Tools
+Dropbox:EVB6208/4.Software information/Tools/Serial Debug Tool
 
 <img src="https://github.com/industio/evb6208/blob/main/img/IDO-EVB6208-V1A%20%20Linux%20User%20Manual/document_image_rId34.png" width="500" title="" crop="0,0,1,1" id="hUZ0j" class="ne-image">
 
@@ -954,7 +954,7 @@ The mainboard debug serial port is located at J10. It is recommended to use the 
 
 1. Open MobaXterm. The download link is as follows:
 
-Link: https://www.dropbox.com/home/Tools
+Dropbox:EVB6208/4.Software information/Tools/Serial Debug Tool
 
 <img src="https://github.com/industio/evb6208/blob/main/img/IDO-EVB6208-V1A%20%20Linux%20User%20Manual/document_image_rId60.png" width="500" title="" crop="0,0,1,1" id="MWy2O" class="ne-image">
 
