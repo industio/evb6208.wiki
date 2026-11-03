@@ -37,7 +37,7 @@ The mainboard reserves a DEBUG UART interface, which can be used to view log inf
 
 USB-to-UART module driver and driver installation video.
 
-Please obtain it from the following path: `https://www.dropbox.com/home/EVB6208/4.Software%20information/Tools`
+Please obtain it from the following path: Dropbox/EVB6208/4.Software information/Tools/USB-CH340E Driver
 
 ## 3.2 USB-to-UART Connection
 
@@ -75,11 +75,11 @@ Connect the power adapter through the J2 DC005 jack (inner diameter 2mm, outer d
 
 ## 5.1 Install Debug Terminal Tool
 
-Install MobaXterm. Please obtain it from the following path: `https://www.dropbox.com/home/EVB6208/4.Software%20information/Tools`
+Install MobaXterm. Please obtain it from the following path: Dropbox/EVB6208/4.Software information/Tools/Serial Debug Tool
 
 ## 5.2 Install ADB Tool
 
-Please obtain the ADB tool package from the following path: `https://www.dropbox.com/home/EVB6208/4.Software%20information/Tools`. For specific usage of the ADB tool, refer to `readme.txt` under the compressed package.
+Please obtain the ADB tool package from the following path: DropboxEVB6208/4.Software information/Tools/ADB Tools. For specific usage of the ADB tool, refer to `readme.txt` under the compressed package.
 
 # 6. Debug Methods
 
@@ -224,7 +224,6 @@ Click [Upgrade Firmware] -> [Firmware] to select the firmware to flash, as shown
 
 Select firmware; here, the Buildroot full package firmware is used as an example, as shown below:
 
-<font style="color:#DF2A3F;">The corresponding firmware network disk path is `SDK/EVB3562-Linux/Buildroot`</font>
 
 <img src="https://github.com/industio/evb6208/blob/main/img/IDO%E2%80%90EVB6208%E2%80%90V1%20Development%20Board%20Quick%20Start%20Guide/document_image_rId38.png" width="500" title="" crop="0,0,1,1" id="qrGTD" class="ne-image">
 
