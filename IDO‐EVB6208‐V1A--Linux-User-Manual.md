@@ -514,7 +514,7 @@ ADB logs in with the root account by default, as shown below:
 The mainboard supports SSH debug. The default login credentials are:
 
 1. Account: `linaro`
-2. Password: `linaro`
+2. Password: `123456`
 3. Port: `22`
 
 SSH debug is shown below:
