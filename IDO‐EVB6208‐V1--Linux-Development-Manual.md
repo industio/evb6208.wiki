@@ -16,7 +16,7 @@ IDO-EVB3562-V2A Back
 
 ## 2.1. Get SDK from Dropbox
 
-Download path: Dropbox/EVB6208/4.Software information/SDK-V1.0/
+Download path: Dropbox/EVB6208/4.Software information/SDK
 
 ### 2.1.2. Verify MD5 Checksum
 
