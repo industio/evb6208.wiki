@@ -14,154 +14,352 @@ IDO-EVB3562-V2A Back
 
 # 2 Linux Development
 
+
+
 ## 2.1. Get SDK from Dropbox
 
-Download path: Dropbox/EVB6208/4.Software information/SDK
+
+
+Download path: Dropbox/EVB6208/4. Software information /SDK/
+
+
 
 ### 2.1.2. Verify MD5 Checksum
 
+
+
 ```bash
+
 $ md5sum rk3562_linux5.10_rkr4_v1.tar.gz
+
 ```
+
+
 
 ### 2.1.3. Extract
 
+
+
 First prepare an empty folder to store the SDK. It is recommended to use a directory under home. This document uses `~/evb6208` as an example.
 
+
+
 ```bash
+
  $ mkdir ~/evb3562
+
  $ cd ~/evb3562
+
  $ tar -xvf rk3562_linux5.10_rkr4_v1.tar.gz -C ./
+
+
 
  $ cd RK3562_Linux5.10_RKR4
 
-# View branches
- $ git branch
-* EVB6208-Buildroot2024-Debian12-Ubuntu20
-  EVB6208-Buildroot2024-Debian12-Ubuntu20-Preempt-RT
-  EVB6208-Buildroot2024-Debian12-Ubuntu20-XENOMAI-RT
+
 
 # Get the code
+
 $ git reset --hard
+
 ```
+
+
 
 ## 2.2 Get SDK from GitHub
 
-### 2.2.1 Install the repo Tool
+
+
+### 2.2.1. Install the repo Tool
+
+
 
 The evb6208 git repository contains the repo tool. First download the evb6208 git repository:
 
+
+
 ```shell
+
 git clone https://github.com/industio/evb6208.git
+
 ```
+
+
 
 Add the git-repo directory to PATH:
 
+
+
 ```shell
+
 $ cd evb6208
+
 $ echo "export PATH=$(realpath git-repo):\$PATH" >> ~/.bashrc
+
 $ source ~/.bashrc
+
 ```
 
-### 2.2.2 Fetch SDK
+
+
+### 2.2.2. Fetch SDK
+
+
+
+Fetch buildroot_sdk:
+
+
 
 ```shell
+
 $ mkdir ~/evb6208_sdk
+
 $ cd ~/evb6208_sdk
+
 $ repo init -u https://github.com/industio/evb6208.git -b main -m manifests/evb6208.xml
+
+$ repo sync
+
 ```
+
+
+
+Fetch buildroot_rt_sdk:
+
+
+
+```shell
+
+$ mkdir ~/evb6208_sdk
+
+$ cd ~/evb6208_sdk
+
+$ repo init -u https://github.com/industio/evb6208.git -b main -m manifests/evb6208_preempt.xml
+
+$ repo sync
+
+```
+
+
+
+Fetch debian_sdk:
+
+
+
+```shell
+
+$ mkdir ~/evb6208_sdk
+
+$ cd ~/evb6208_sdk
+
+$ repo init -u https://github.com/industio/evb6208.git -b main -m manifests/evb6208_debian.xml
+
+$ repo sync
+
+```
+
+
+
+Fetch debian_rt_sdk:
+
+
+
+```shell
+
+$ mkdir ~/evb6208_sdk
+
+$ cd ~/evb6208_sdk
+
+$ repo init -u https://github.com/industio/evb6208.git -b main -m manifests/evb6208_debian_preempt.xml
+
+$ repo sync
+
+```
+
+
 
 ## 2.3. SDK Directory Introduction
 
-```bash
-$ tree -L 1 
-.
-├── app
-├── buildroot
-├── build.sh -> device/rockchip/common/scripts/build.sh
-├── common -> device/rockchip/common
-├── Copyright_Statement.md -> docs/licenses/LICENSE
-├── debian
-├── device
-├── docker.sh
-├── docs
-├── external
-├── hal
-├── kernel -> kernel-5.10
-├── kernel-5.10
-├── Makefile -> device/rockchip/common/Makefile
-├── output
-├── prebuilts
-├── README.md -> device/rockchip/common/README.md
-├── rkbin
-├── rkflash.sh -> device/rockchip/common/scripts/rkflash.sh
-├── rockdev -> output/firmware
-├── rootfs
-├── rtos
-├── tools
-├── u-boot
-└── yocto
-```
+
 
 ```bash
-app: Stores upper-layer application APPs, mainly some application demos.
-buildroot: Root filesystem developed based on Buildroot (2021).
-device/rockchip: Stores chip board-level configurations and scripts and files for SDK compilation and firmware packaging.
-docs: Stores general development guides, chip platform-related documents, Linux system development documents, and other reference documents.
-external: Stores third-party related repositories, including display, audio/video, camera, network, security, etc.
-kernel: Stores Kernel development code.
-output: Stores firmware information, compilation information, XML, host environment, etc. generated each time.
-prebuilts: Stores cross-compilation toolchains.
-rkbin: Stores Rockchip-related binaries and tools.
-rockdev: Stores compiled output firmware, actually soft-linked to output/firmware.
-tools: Stores common tools for Linux and Windows operating systems.
-u-boot: Stores U-Boot code developed based on v2017.09.
-rtos: Stores rtos-related source code.
-yocto: Stores yocto-related compilation scripts and code.
+
+$ tree -L 1 
+
+.
+
+├── app
+
+├── buildroot
+
+├── build.sh -> device/rockchip/common/scripts/build.sh
+
+├── common -> device/rockchip/common
+
+├── Copyright_Statement.md -> docs/licenses/LICENSE
+
+├── debian
+
+├── device
+
+├── docker.sh
+
+├── docs
+
+├── external
+
+├── hal
+
+├── kernel -> kernel-5.10
+
+├── kernel-5.10
+
+├── Makefile -> device/rockchip/common/Makefile
+
+├── output
+
+├── prebuilts
+
+├── README.md -> device/rockchip/common/README.md
+
+├── rkbin
+
+├── rkflash.sh -> device/rockchip/common/scripts/rkflash.sh
+
+├── rockdev -> output/firmware
+
+├── rootfs
+
+├── rtos
+
+├── tools
+
+├── u-boot
+
+└── yocto
+
 ```
+
+
+
+```bash
+
+app: Stores upper-layer application APPs, mainly some application demos.
+
+buildroot: Root filesystem developed based on Buildroot (2021).
+
+device/rockchip: Stores chip board-level configurations and scripts and files for SDK compilation and firmware packaging.
+
+docs: Stores general development guides, chip platform-related documents, Linux system development documents, and other reference documents.
+
+external: Stores third-party related repositories, including display, audio/video, camera, network, security, etc.
+
+kernel: Stores Kernel development code.
+
+output: Stores firmware information, compilation information, XML, host environment, etc. generated each time.
+
+prebuilts: Stores cross-compilation toolchains.
+
+rkbin: Stores Rockchip-related binaries and tools.
+
+rockdev: Stores compiled output firmware, actually soft-linked to output/firmware.
+
+tools: Stores common tools for Linux and Windows operating systems.
+
+u-boot: Stores U-Boot code developed based on v2017.09.
+
+rtos: Stores rtos-related source code.
+
+yocto: Stores yocto-related compilation scripts and code.
+
+```
+
+
 
 **<font style="color:#DF2A3F;">Note:</font>**
 
+
+
 1. The SDK uses cross-compilation, so use the SDK on an X86_64 computer. Do not download the SDK to the board.
+
 2. Use Ubuntu 22.04 (physical machine or virtual machine) for the compilation environment. Using other versions may cause compilation errors.
+
 3. Do not store or extract the SDK in a virtual machine shared folder or a non-English directory.
+
 4. Use a normal user throughout SDK acquisition and compilation. Root privileges are neither allowed nor required (unless apt software installation is needed).
+
+
 
 ## 2.4. Configuration File Introduction
 
+
+
 In the `device/rockchip/rk3562` directory, there are configuration files for different board types (`xxxx_defconfig`), used to manage the compilation configuration of each stage of the SDK. `ido-evb6208-v1*_defconfig` serves as the base configuration. Configuration files for other board types reference `ido-evb6208-v1*_defconfig` and override some of its variable configurations. Take `ido-evb6208-v1a-mipi_defconfig` as an example:
 
+
+
 ```bash
+
 RK_WIFIBT_CHIP="AP6256"
+
 RK_UBOOT_SPL=y
+
 RK_KERNEL_CFG="rockchip_linux_defconfig"							# kernel compilation configuration
+
 RK_KERNEL_DTS_NAME="ido-evb6208-v1a-mipi"		# board dts name
+
 RK_PARAMETER="parameter-evb3562.txt"									# partition table used for packaging
+
 RK_USE_FIT_IMG=y
+
 RK_ROOTFS_SYSTEM_BUILDROOT=y													# rootfs type used
+
 ```
+
+
 
 ## 2.5 Partition Description
 
+
+
 The `parameter-flash.txt` file contains the firmware partition information. Take `parameter-evb3562.txt` as an example:
 
+
+
 ```bash
+
 FIRMWARE_VER: 1.0
+
 MACHINE_MODEL: RK3562
+
 MACHINE_ID: 007
+
 MANUFACTURER: RK3562
+
 MAGIC: 0x5041524B
+
 ATAG: 0x00200800
+
 MACHINE: 0xffffffff
+
 CHECK_MASK: 0x80
+
 PWR_HLD: 0,0,A,0,1
+
 TYPE: GPT
+
 GROW_ALIGN: 0
+
 CMDLINE: mtdparts=:0x00002000@0x00004000(uboot),0x00002000@0x00006000(misc),0x00020000@0x00008000(boot),0x00040000@0x00028000(recovery),0x00010000@0x00068000(backup),0x00400000@0x00078000(userdata),0x00040000@0x00478000(oem),-@0x004B8000(rootfs:grow)
+
 uuid:rootfs=614e0000-0000-4b53-8000-1d28000054a9
+
 ```
 
+
+
 The CMDLINE attribute is what we focus on. Taking uboot as an example, in `0x00002000@0x00002000(uboot)`, `0x00002000` is the starting position of the uboot partition, and `0x00004000` is the partition size, and so on.
+
 
 # 3. Compilation
 
