@@ -16,21 +16,21 @@
 - [IDO-EVB6208-V1 Creating a Linux Bootable SD Card](IDO-EVB6208-V1--Creating-a-Linux-Bootable-SD-Card) — Create a Linux boot SD card (Optional)
 
 ### System Usage and Development
-- [IDO-EVB6208-V1A Linux User Manual](IDO-EVB6208-V1A-Linux-User-Manual) — System configuration and daily usage
+- [IDO-EVB6208-V1A Linux User Manual](IDO-EVB6208-V1A--Linux-User-Manual) — System configuration and daily usage
 - [RK Docker Compilation Environment Import Guide](RK-Docker-Compilation-Environment-Import-Guide) — Docker Compilation Environment Import Guide
-- [IDO-EVB6208-V1 Linux Development Manual](IDO-EVB6208-V1-Linux-Development-Manual) — Drivers, compilation, and low-level development
+- [IDO-EVB6208-V1 Linux Development Manual](IDO-EVB6208-V1--Linux-Development-Manual) — Drivers, compilation, and low-level development
 - [IDO-EVB6208-V1 File System Packaging Method](IDO-EVB6208-V1-File-System-Packaging-Method) — File system packaging
 
 ### Docker and Containers
-- [IDO-EVB6208-V1 Docker Container Installation and Usage Manual](IDO-EVB6208-V1-Docker-Container-Installation-and-Usage-Manual) — Docker installation and usage
+- [IDO-EVB6208-V1 Docker Container Installation and Usage Manual](IDO-EVB6208-V1--Docker-Container-Installation-and-Usage-Manual) — Docker installation and usage
 
 ### Configuration and Debugging
-- [IDO-EVB6208-V1 Boot Logo Replacement Method](IDO-EVB6208-V1-Boot-Logo-Replacement-Method) — Boot logo enable and replacement
+- [IDO-EVB6208-V1 Boot Logo Replacement Method](IDO-EVB6208-V1--Boot-Logo-Replacement-Method) — Boot logo enable and replacement
 - [IDO-EVB6208-V1 MAC Address Flashing Method](IDO-EVB6208-V1--MAC-Address-Flashing-Method) — MAC address flashing
 
 ## 📋 Product Information
-- [IDO-EVB6208-V1 Introduction](IDO-EVB6208-V1-Introduction) 
-- [IDO-EVB6208-V1 Hardware Specifications](IDO-EVB6208-V1-Hardware-Specifications) 
+- [IDO-EVB6208-V1 Introduction](IDO-EVB6208-V1-Introduction)
+- [IDO-EVB6208-V1 Hardware Specifications](IDO-EVB6208-V1-Hardware-Specifications)
 
 ## 🔗 Full Navigation
 
