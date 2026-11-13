@@ -1,4 +1,4 @@
-### IDO-EVB3506 Wiki
+### IDO-EVB6208 Wiki
 
 <details>
 <summary>📁 Product Overview</summary>
