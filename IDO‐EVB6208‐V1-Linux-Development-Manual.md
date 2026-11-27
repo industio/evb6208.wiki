@@ -177,6 +177,37 @@ $ repo sync
 ```
 
 
+Fetch the Ubuntu SDK:
+
+
+```shell
+
+$ mkdir ~/evb6208_sdk
+
+$ cd ~/evb6208_sdk
+
+$ repo init -u https://github.com/industio/evb6208.git -b main -m manifests/evb6208_ubuntu.xml
+
+$ repo sync
+
+```
+
+
+Fetch the Ubuntu RT SDK:
+
+```shell
+
+$ mkdir ~/evb6208_sdk
+
+$ cd ~/evb6208_sdk
+
+$ repo init -u https://github.com/industio/evb6208.git -b main -m manifests/evb6208_ubuntu_preempt.xml
+
+$ repo sync
+
+```
+
+
 
 ## 2.3. SDK Directory Introduction
 
